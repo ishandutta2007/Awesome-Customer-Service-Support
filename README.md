@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Customer-Service-Support/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Customer-Service-Support?style=social" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Customer-Service-Support/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Customer-Service-Support?style=social" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Customer-Service-Support/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -53,90 +53,90 @@ The global customer service software market is estimated at **$15.6B–$19.1B in
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub star count (descending). Click any star badge to view the repository's stargazers.*
+*Sorted by GitHub Stars_Count (descending). Click any Stars_Badge to view the repository's stargazers.*
 
-- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Workflow automation platform for automating ticket triage, VIP customer Slack alerts, sentiment tagging via local LLMs, and CRM/billing status lookups.
 
-- **[Apache Superset](https://github.com/apache/superset)** [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+- **[Apache Superset](https://github.com/apache/superset)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
   Enterprise-ready data visualization and BI platform for building First Response Time (FRT), SLA compliance, CSAT, and ticket-volume dashboards.
 
-- **[Odoo (Helpdesk, Live Chat & Knowledge)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo (Helpdesk, Live Chat & Knowledge)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source business suite uniting customer helpdesk Kanban pipelines, website live chat, customer `/my` portal, and direct RMA/refund/invoice actions.
 
-- **[Metabase](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+- **[Metabase](https://github.com/metabase/metabase)** [![GitHub_Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   Simple, self-hosted business intelligence and analytics tool for tracking support team KPIs, SLA adherence, and customer satisfaction trends.
 
-- **[Discourse](https://github.com/discourse/discourse)** [![GitHub stars](https://img.shields.io/github/stars/discourse/discourse?style=social&color=white)](https://github.com/discourse/discourse/stargazers)  
+- **[Discourse](https://github.com/discourse/discourse)** [![GitHub_Stars](https://img.shields.io/github/stars/discourse/discourse?style=social&color=white)](https://github.com/discourse/discourse/stargazers)  
   Modern open-source community forum platform widely deployed for peer-to-peer customer support communities and self-service Q&A deflection.
 
-- **[Outline](https://github.com/outline/outline)** [![GitHub stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
+- **[Outline](https://github.com/outline/outline)** [![GitHub_Stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
   Fast, collaborative self-hosted knowledge base used to publish searchable public Help Centers, troubleshooting guides, and internal agent playbooks.
 
-- **[Chatwoot](https://github.com/chatwoot/chatwoot)** [![GitHub stars](https://img.shields.io/github/stars/chatwoot/chatwoot?style=social&color=white)](https://github.com/chatwoot/chatwoot/stargazers)  
+- **[Chatwoot](https://github.com/chatwoot/chatwoot)** [![GitHub_Stars](https://img.shields.io/github/stars/chatwoot/chatwoot?style=social&color=white)](https://github.com/chatwoot/chatwoot/stargazers)  
   Leading open-source omnichannel customer engagement suite uniting website live chat, email, WhatsApp, Instagram, Telegram, SMS, a self-service Help Center, and AI bot webhooks.
 
-- **[Onyx (formerly Danswer)](https://github.com/onyx-dot-app/onyx)** [![GitHub stars](https://img.shields.io/github/stars/onyx-dot-app/onyx?style=social&color=white)](https://github.com/onyx-dot-app/onyx/stargazers)  
+- **[Onyx (formerly Danswer)](https://github.com/onyx-dot-app/onyx)** [![GitHub_Stars](https://img.shields.io/github/stars/onyx-dot-app/onyx?style=social&color=white)](https://github.com/onyx-dot-app/onyx/stargazers)  
   Open-source enterprise AI search and conversational assistant connecting internal docs, wikis, and past tickets to power grounded AI customer support deflection.
 
-- **[LiveKit](https://github.com/livekit/livekit)** [![GitHub stars](https://img.shields.io/github/stars/livekit/livekit?style=social&color=white)](https://github.com/livekit/livekit/stargazers)  
+- **[LiveKit](https://github.com/livekit/livekit)** [![GitHub_Stars](https://img.shields.io/github/stars/livekit/livekit?style=social&color=white)](https://github.com/livekit/livekit/stargazers)  
   Real-time WebRTC infrastructure for in-app voice/video support calls, screen-sharing co-browsing, and conversational AI voice agents.
 
-- **[UVdesk](https://github.com/uvdesk/community-skeleton)** [![GitHub stars](https://img.shields.io/github/stars/uvdesk/community-skeleton?style=social&color=white)](https://github.com/uvdesk/community-skeleton/stargazers)  
+- **[UVdesk](https://github.com/uvdesk/community-skeleton)** [![GitHub_Stars](https://img.shields.io/github/stars/uvdesk/community-skeleton?style=social&color=white)](https://github.com/uvdesk/community-skeleton/stargazers)  
   Open-source e-commerce and SaaS helpdesk platform (strong open-source alternative to Gorgias) bundling a customer ticketing portal, knowledge base, and order-verification plugins.
 
-- **[BookStack](https://github.com/BookStackApp/BookStack)** [![GitHub stars](https://img.shields.io/github/stars/BookStackApp/BookStack?style=social&color=white)](https://github.com/BookStackApp/BookStack/stargazers)  
+- **[BookStack](https://github.com/BookStackApp/BookStack)** [![GitHub_Stars](https://img.shields.io/github/stars/BookStackApp/BookStack?style=social&color=white)](https://github.com/BookStackApp/BookStack/stargazers)  
   Simple, self-hosted wiki and documentation platform organized into books and chapters for customer-facing Help Centers and internal agent SOPs.
 
-- **[Botpress](https://github.com/botpress/botpress)** [![GitHub stars](https://img.shields.io/github/stars/botpress/botpress?style=social&color=white)](https://github.com/botpress/botpress/stargazers)  
+- **[Botpress](https://github.com/botpress/botpress)** [![GitHub_Stars](https://img.shields.io/github/stars/botpress/botpress?style=social&color=white)](https://github.com/botpress/botpress/stargazers)  
   Open-source conversational AI platform for building LLM-powered customer support chatbots, automated ticket deflection flows, and multi-channel integrations.
 
-- **[Formbricks](https://github.com/formbricks/formbricks)** [![GitHub stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
+- **[Formbricks](https://github.com/formbricks/formbricks)** [![GitHub_Stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
   Open-source Experience Management platform enabling automated post-ticket CSAT micro-surveys, NPS tracking, and customer feedback loops.
 
-- **[Flarum](https://github.com/flarum/framework)** [![GitHub stars](https://img.shields.io/github/stars/flarum/framework?style=social&color=white)](https://github.com/flarum/framework/stargazers)  
+- **[Flarum](https://github.com/flarum/framework)** [![GitHub_Stars](https://img.shields.io/github/stars/flarum/framework?style=social&color=white)](https://github.com/flarum/framework/stargazers)  
   Lightweight, extensible open-source forum software ideal for fast customer support communities and public feature-request boards.
 
-- **[GLPI](https://github.com/glpi-project/glpi)** [![GitHub stars](https://img.shields.io/github/stars/glpi-project/glpi?style=social&color=white)](https://github.com/glpi-project/glpi/stargazers)  
+- **[GLPI](https://github.com/glpi-project/glpi)** [![GitHub_Stars](https://img.shields.io/github/stars/glpi-project/glpi?style=social&color=white)](https://github.com/glpi-project/glpi/stargazers)  
   Comprehensive open-source service management and asset tracking platform featuring multi-entity ticket queues, technician scheduling, SLA rules, and self-service portals.
 
-- **[Zammad](https://github.com/zammad/zammad)** [![GitHub stars](https://img.shields.io/github/stars/zammad/zammad?style=social&color=white)](https://github.com/zammad/zammad/stargazers)  
+- **[Zammad](https://github.com/zammad/zammad)** [![GitHub_Stars](https://img.shields.io/github/stars/zammad/zammad?style=social&color=white)](https://github.com/zammad/zammad/stargazers)  
   Modern web-based open-source helpdesk and customer support ticketing system offering omnichannel intake (email, chat, phone, social), SLA escalations, and full-text search.
 
-- **[Papercups](https://github.com/papercups-io/papercups)** [![GitHub stars](https://img.shields.io/github/stars/papercups-io/papercups?style=social&color=white)](https://github.com/papercups-io/papercups/stargazers)  
+- **[Papercups](https://github.com/papercups-io/papercups)** [![GitHub_Stars](https://img.shields.io/github/stars/papercups-io/papercups?style=social&color=white)](https://github.com/papercups-io/papercups/stargazers)  
   Open-source live customer chat widget written in Elixir/Phoenix with Slack/Mattermost two-way sync and customizable web embeds.
 
-- **[FreeSWITCH](https://github.com/signalwire/freeswitch)** [![GitHub stars](https://img.shields.io/github/stars/signalwire/freeswitch?style=social&color=white)](https://github.com/signalwire/freeswitch/stargazers)  
+- **[FreeSWITCH](https://github.com/signalwire/freeswitch)** [![GitHub_Stars](https://img.shields.io/github/stars/signalwire/freeswitch?style=social&color=white)](https://github.com/signalwire/freeswitch/stargazers)  
   Scalable open-source communications platform for cloud voice telephony, IVR menus, and call-center ACD routing.
 
-- **[FreeScout](https://github.com/freescout-help-desk/freescout)** [![GitHub stars](https://img.shields.io/github/stars/freescout-help-desk/freescout?style=social&color=white)](https://github.com/freescout-help-desk/freescout/stargazers)  
+- **[FreeScout](https://github.com/freescout-help-desk/freescout)** [![GitHub_Stars](https://img.shields.io/github/stars/freescout-help-desk/freescout?style=social&color=white)](https://github.com/freescout-help-desk/freescout/stargazers)  
   Lightweight, self-hosted Help Scout and Zendesk alternative built on PHP/Laravel featuring shared team inboxes, agent collision detection, and modular plugins.
 
-- **[osTicket](https://github.com/osTicket/osTicket)** [![GitHub stars](https://img.shields.io/github/stars/osTicket/osTicket?style=social&color=white)](https://github.com/osTicket/osTicket/stargazers)  
+- **[osTicket](https://github.com/osTicket/osTicket)** [![GitHub_Stars](https://img.shields.io/github/stars/osTicket/osTicket?style=social&color=white)](https://github.com/osTicket/osTicket/stargazers)  
   Battle-tested open-source support ticketing system routing email, web forms, and API inquiries into customizable queues, SLAs, and agent auto-assignments.
 
-- **[Asterisk](https://github.com/asterisk/asterisk)** [![GitHub stars](https://img.shields.io/github/stars/asterisk/asterisk?style=social&color=white)](https://github.com/asterisk/asterisk/stargazers)  
+- **[Asterisk](https://github.com/asterisk/asterisk)** [![GitHub_Stars](https://img.shields.io/github/stars/asterisk/asterisk?style=social&color=white)](https://github.com/asterisk/asterisk/stargazers)  
   Open-source PBX and telephony toolkit powering custom call-center queues, IVR trees, and VoIP customer support desks.
 
-- **[Chaskiq](https://github.com/chaskiq/chaskiq)** [![GitHub stars](https://img.shields.io/github/stars/chaskiq/chaskiq?style=social&color=white)](https://github.com/chaskiq/chaskiq/stargazers)  
+- **[Chaskiq](https://github.com/chaskiq/chaskiq)** [![GitHub_Stars](https://img.shields.io/github/stars/chaskiq/chaskiq?style=social&color=white)](https://github.com/chaskiq/chaskiq/stargazers)  
   Open-source conversational marketing and live-chat support platform (Intercom alternative) with an embeddable messenger and automated campaigns.
 
-- **[Frappe Helpdesk](https://github.com/frappe/helpdesk)** [![GitHub stars](https://img.shields.io/github/stars/frappe/helpdesk?style=social&color=white)](https://github.com/frappe/helpdesk/stargazers)  
+- **[Frappe Helpdesk](https://github.com/frappe/helpdesk)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/helpdesk?style=social&color=white)](https://github.com/frappe/helpdesk/stargazers)  
   Modern, sleek open-source customer support ticketing app built on the Frappe Framework offering SLA policies, saved replies, knowledge base articles, and ERPNext order context.
 
-- **[Peppermint](https://github.com/Peppermint-Lab/peppermint)** [![GitHub stars](https://img.shields.io/github/stars/Peppermint-Lab/peppermint?style=social&color=white)](https://github.com/Peppermint-Lab/peppermint/stargazers)  
+- **[Peppermint](https://github.com/Peppermint-Lab/peppermint)** [![GitHub_Stars](https://img.shields.io/github/stars/Peppermint-Lab/peppermint?style=social&color=white)](https://github.com/Peppermint-Lab/peppermint/stargazers)  
   Clean, modern open-source ticket management and helpdesk workspace built with TypeScript, Next.js, and PostgreSQL for streamlined customer and IT support.
 
-- **[Faveo Helpdesk (Community Edition)](https://github.com/ladybirdweb/faveo-helpdesk)** [![GitHub stars](https://img.shields.io/github/stars/ladybirdweb/faveo-helpdesk?style=social&color=white)](https://github.com/ladybirdweb/faveo-helpdesk/stargazers)  
+- **[Faveo Helpdesk (Community Edition)](https://github.com/ladybirdweb/faveo-helpdesk)** [![GitHub_Stars](https://img.shields.io/github/stars/ladybirdweb/faveo-helpdesk?style=social&color=white)](https://github.com/ladybirdweb/faveo-helpdesk/stargazers)  
   Open-source automated helpdesk system built on Laravel featuring ticket lifecycle management, canned responses, SLA reminders, and a client portal.
 
-- **[Request Tracker (RT — Best Practical)](https://github.com/bestpractical/rt)** [![GitHub stars](https://img.shields.io/github/stars/bestpractical/rt?style=social&color=white)](https://github.com/bestpractical/rt/stargazers)  
+- **[Request Tracker (RT — Best Practical)](https://github.com/bestpractical/rt)** [![GitHub_Stars](https://img.shields.io/github/stars/bestpractical/rt?style=social&color=white)](https://github.com/bestpractical/rt/stargazers)  
   Mature, industrial-strength open-source enterprise ticketing system trusted by universities, security teams, and global organizations for high-volume email/web issue tracking.
 
-- **[Znuny (LTS Fork of OTRS)](https://github.com/znuny/Znuny)** [![GitHub stars](https://img.shields.io/github/stars/znuny/Znuny?style=social&color=white)](https://github.com/znuny/Znuny/stargazers)  
+- **[Znuny (LTS Fork of OTRS)](https://github.com/znuny/Znuny)** [![GitHub_Stars](https://img.shields.io/github/stars/znuny/Znuny?style=social&color=white)](https://github.com/znuny/Znuny/stargazers)  
   Enterprise-grade open-source service desk and ticketing system supporting ITIL processes, granular queue ACLs, SLA escalations, and automated email/SOAP/REST workflows.
 
-- **[Tiledesk](https://github.com/Tiledesk/tiledesk-dashboard)** [![GitHub stars](https://img.shields.io/github/stars/Tiledesk/tiledesk-dashboard?style=social&color=white)](https://github.com/Tiledesk/tiledesk-dashboard/stargazers)  
+- **[Tiledesk](https://github.com/Tiledesk/tiledesk-dashboard)** [![GitHub_Stars](https://img.shields.io/github/stars/Tiledesk/tiledesk-dashboard?style=social&color=white)](https://github.com/Tiledesk/tiledesk-dashboard/stargazers)  
   Open-source live chat and conversational AI chatbot platform combining visual dialogue flow builders, omnichannel handoff to human agents, and WhatsApp/web widgets.
 
 > 💡 **Frameworks for building custom systems**: Combine **Chatwoot / Zammad / Frappe Helpdesk** (omnichannel support inbox), **Outline / BookStack** (public Help Center), **Onyx + Ollama** (AI support agent), **Formbricks** (post-resolution CSAT), and **Metabase** (support SLA analytics) for a sovereign Customer Service & Support stack.
