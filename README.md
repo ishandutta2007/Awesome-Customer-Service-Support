@@ -1,50 +1,40 @@
-# Awesome-Customer-Service-Support
+<p align="center">
+  <img src="./assets/banner.svg" alt="Awesome Customer Service &amp; Support Ecosystem Banner" width="100%" />
+</p>
 
-## Top Customer Service & Support Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Customer-Service-Support/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Customer-Service-Support?style=social" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Customer-Service-Support/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🎧 Awesome Customer Service & Support
 
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Omnichannel Helpdesks, Shared Team Inboxes, Live Chat Widgets, Self-Service Knowledge Bases, SLA Ticketing & AI Support Agents*  
+> **The Definitive Curated List of Customer Service Software, Omnichannel Helpdesks, Live Chat Widgets, Self-Service Knowledge Bases & AI Support Agents (SaaS & Open-Source)**
 
 **Last updated: December 2026**
 
+This repository tracks the top **SaaS customer service platforms** and **open-source helpdesk & support projects** on GitHub. Whether you are evaluating enterprise CRM service clouds, comparing transparent SaaS pricing and free tiers, or building a sovereign self-hosted support stack, this guide helps customer support leaders, SaaS founders, and platform engineers choose the right tools.
 
+Contributions welcome! Open a PR to add or update entries. Keep descriptions factual and link to official sites or repositories.
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Customer Service & Support**. These tools centralize customer inquiries across email, live chat, WhatsApp, SMS, social media, and voice into unified agent workspaces—automating ticket routing, SLA escalations, self-service knowledge bases, CSAT surveys, and AI-assisted resolution workflows.
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#open-source-github-projects)
+- [🤝 How to Contribute](#how-to-contribute)
+- [⚠️ Disclaimer](#disclaimer)
+- [⭐ Star History](#star-history)
+- [💖 Support](#support)
 
-
-**Examples** include Oracle Service Cloud, Zendesk, Salesforce Service Cloud, Freshdesk, Intercom, Help Scout, ServiceNow Customer Service Management (CSM), Gorgias, Zoho Desk, and Kustomer (the category leaders). 
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for omnichannel customer engagement (`Chatwoot`, `Zammad`, `FreeScout`, `UVdesk`, `osTicket`, `Peppermint`), self-hosted live chat & messaging widgets (`Papercups`, `Chaskiq`, `Tiledesk`), enterprise ITSM & service desks (`GLPI`, `OTRS / Znuny`, `Request Tracker`), and self-service knowledge bases & AI deflection (`Outline`, `BookStack`, `Onyx / Danswer`) — ideal for customer support leaders, SaaS founders, and platform engineers building sovereign support stacks.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global customer service software market is estimated at **$15.6B–$19.1B in 2026** (with the core helpdesk segment at **$13.6B–$15.6B**), expanding rapidly at ~12%–20% CAGR driven by AI support agents and automated self-service. Structurally, the sector is **fragmented at the base**—with thousands of niche and SMB-focused vendors—while **concentrated at the top**, where a handful of enterprise platform giants (Oracle, Salesforce, ServiceNow, Zendesk) capture the majority of large-scale deployments and revenue.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Scale (Revenue / Valuation) |
 | --- | --- | --- | --- | --- |
@@ -61,154 +51,118 @@ The global customer service software market is estimated at **$15.6B–$19.1B in
 
 
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
+*Sorted by GitHub star count (descending). Click any star badge to view the repository's stargazers.*
 
+- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+  Workflow automation platform for automating ticket triage, VIP customer Slack alerts, sentiment tagging via local LLMs, and CRM/billing status lookups.
 
-- **[Chatwoot](https://github.com)**  
+- **[Apache Superset](https://github.com/apache/superset)** [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+  Enterprise-ready data visualization and BI platform for building First Response Time (FRT), SLA compliance, CSAT, and ticket-volume dashboards.
 
-  Leading open-source omnichannel customer engagement suite uniting website live chat, email, WhatsApp, Instagram, Telegram, SMS, a self-service Help Center, and AI bot webhooks.
-
-
-
-- **[Zammad](https://github.com)**  
-
-  Modern web-based open-source helpdesk and customer support ticketing system offering omnichannel intake (email, chat, phone, social), SLA escalations, and full-text search.
-
-
-
-- **[FreeScout](https://github.com)**  
-
-  Lightweight, self-hosted Help Scout and Zendesk alternative built on PHP/Laravel featuring shared team inboxes, agent collision detection, and modular plugins.
-
-
-
-- **[UVdesk](https://github.com)**  
-
-  Open-source e-commerce and SaaS helpdesk platform (strong open-source alternative to Gorgias) bundling a customer ticketing portal, knowledge base, and order-verification plugins.
-
-
-
-- **[osTicket](https://github.com)**  
-
-  Battle-tested open-source support ticketing system routing email, web forms, and API inquiries into customizable queues, SLAs, and agent auto-assignments.
-
-
-
-- **[Peppermint](https://github.com)**  
-
-  Clean, modern open-source ticket management and helpdesk workspace built with TypeScript, Next.js, and PostgreSQL for streamlined customer and IT support.
-
-
-
-- **[Tiledesk](https://github.com)**  
-
-  Open-source live chat and conversational AI chatbot platform combining visual dialogue flow builders, omnichannel handoff to human agents, and WhatsApp/web widgets.
-
-
-
-- **[Znuny (LTS Fork of OTRS)](https://github.com)**  
-
-  Enterprise-grade open-source service desk and ticketing system supporting ITIL processes, granular queue ACLs, SLA escalations, and automated email/SOAP/REST workflows.
-
-
-
-- **[Request Tracker (RT — Best Practical)](https://github.com)**  
-
-  Mature, industrial-strength open-source enterprise ticketing system trusted by universities, security teams, and global organizations for high-volume email/web issue tracking.
-
-
-
-- **[GLPI](https://github.com)**  
-
-  Comprehensive open-source service management and asset tracking platform featuring multi-entity ticket queues, technician scheduling, SLA rules, and self-service portals.
-
-
-
-- **[ERPNext (Frappe Helpdesk)](https://github.com)**  
-
-  Modern, sleek open-source customer support ticketing app built on the Frappe Framework offering SLA policies, saved replies, knowledge base articles, and ERP order context.
-
-
-
-- **[Odoo (Helpdesk, Live Chat & Knowledge)](https://github.com)**  
-
+- **[Odoo (Helpdesk, Live Chat & Knowledge)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source business suite uniting customer helpdesk Kanban pipelines, website live chat, customer `/my` portal, and direct RMA/refund/invoice actions.
 
+- **[Metabase](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+  Simple, self-hosted business intelligence and analytics tool for tracking support team KPIs, SLA adherence, and customer satisfaction trends.
 
+- **[Discourse](https://github.com/discourse/discourse)** [![GitHub stars](https://img.shields.io/github/stars/discourse/discourse?style=social&color=white)](https://github.com/discourse/discourse/stargazers)  
+  Modern open-source community forum platform widely deployed for peer-to-peer customer support communities and self-service Q&A deflection.
 
-- **[Faveo Helpdesk (Community Edition)](https://github.com)**  
+- **[Outline](https://github.com/outline/outline)** [![GitHub stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
+  Fast, collaborative self-hosted knowledge base used to publish searchable public Help Centers, troubleshooting guides, and internal agent playbooks.
 
-  Open-source automated helpdesk system built on Laravel featuring ticket lifecycle management, canned responses, SLA reminders, and a client portal.
+- **[Chatwoot](https://github.com/chatwoot/chatwoot)** [![GitHub stars](https://img.shields.io/github/stars/chatwoot/chatwoot?style=social&color=white)](https://github.com/chatwoot/chatwoot/stargazers)  
+  Leading open-source omnichannel customer engagement suite uniting website live chat, email, WhatsApp, Instagram, Telegram, SMS, a self-service Help Center, and AI bot webhooks.
 
-
-
-- **[Outline](https://github.com)** & **[BookStack](https://github.com)**  
-
-  Self-hosted knowledge base platforms used to publish searchable public Help Centers, troubleshooting guides, and internal agent macros/playbooks.
-
-
-
-- **[Formbricks](https://github.com)**  
-
-  Open-source Experience Management platform enabling automated post-ticket CSAT micro-surveys, NPS tracking, and customer feedback loops.
-
-
-
-- **[Discourse](https://github.com)** & **[Flarum](https://github.com)**  
-
-  Modern open-source community forum platforms widely deployed for peer-to-peer customer support communities and self-service Q&A deflection.
-
-
-
-- **[Onyx (formerly Danswer)](https://github.com)**  
-
+- **[Onyx (formerly Danswer)](https://github.com/onyx-dot-app/onyx)** [![GitHub stars](https://img.shields.io/github/stars/onyx-dot-app/onyx?style=social&color=white)](https://github.com/onyx-dot-app/onyx/stargazers)  
   Open-source enterprise AI search and conversational assistant connecting internal docs, wikis, and past tickets to power grounded AI customer support deflection.
 
+- **[LiveKit](https://github.com/livekit/livekit)** [![GitHub stars](https://img.shields.io/github/stars/livekit/livekit?style=social&color=white)](https://github.com/livekit/livekit/stargazers)  
+  Real-time WebRTC infrastructure for in-app voice/video support calls, screen-sharing co-browsing, and conversational AI voice agents.
 
+- **[UVdesk](https://github.com/uvdesk/community-skeleton)** [![GitHub stars](https://img.shields.io/github/stars/uvdesk/community-skeleton?style=social&color=white)](https://github.com/uvdesk/community-skeleton/stargazers)  
+  Open-source e-commerce and SaaS helpdesk platform (strong open-source alternative to Gorgias) bundling a customer ticketing portal, knowledge base, and order-verification plugins.
 
-### Additional Strong Open-Source Options
+- **[BookStack](https://github.com/BookStackApp/BookStack)** [![GitHub stars](https://img.shields.io/github/stars/BookStackApp/BookStack?style=social&color=white)](https://github.com/BookStackApp/BookStack/stargazers)  
+  Simple, self-hosted wiki and documentation platform organized into books and chapters for customer-facing Help Centers and internal agent SOPs.
 
+- **[Botpress](https://github.com/botpress/botpress)** [![GitHub stars](https://img.shields.io/github/stars/botpress/botpress?style=social&color=white)](https://github.com/botpress/botpress/stargazers)  
+  Open-source conversational AI platform for building LLM-powered customer support chatbots, automated ticket deflection flows, and multi-channel integrations.
 
+- **[Formbricks](https://github.com/formbricks/formbricks)** [![GitHub stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
+  Open-source Experience Management platform enabling automated post-ticket CSAT micro-surveys, NPS tracking, and customer feedback loops.
 
-- **[FreeSWITCH](https://github.com)** and **[Asterisk](https://github.com)** for open-source cloud voice telephony, IVR menus, and call-center ACD routing.
+- **[Flarum](https://github.com/flarum/framework)** [![GitHub stars](https://img.shields.io/github/stars/flarum/framework?style=social&color=white)](https://github.com/flarum/framework/stargazers)  
+  Lightweight, extensible open-source forum software ideal for fast customer support communities and public feature-request boards.
 
-- **[LiveKit](https://github.com)** for real-time WebRTC in-app voice/video support calls, screen-sharing co-browsing, and conversational AI voice agents.
+- **[GLPI](https://github.com/glpi-project/glpi)** [![GitHub stars](https://img.shields.io/github/stars/glpi-project/glpi?style=social&color=white)](https://github.com/glpi-project/glpi/stargazers)  
+  Comprehensive open-source service management and asset tracking platform featuring multi-entity ticket queues, technician scheduling, SLA rules, and self-service portals.
 
-- **[n8n](https://github.com)** for automating ticket triage, VIP customer Slack alerts, sentiment tagging via local LLMs, and CRM/billing status lookups.
+- **[Zammad](https://github.com/zammad/zammad)** [![GitHub stars](https://img.shields.io/github/stars/zammad/zammad?style=social&color=white)](https://github.com/zammad/zammad/stargazers)  
+  Modern web-based open-source helpdesk and customer support ticketing system offering omnichannel intake (email, chat, phone, social), SLA escalations, and full-text search.
 
-- **[Apache Superset](https://github.com)** and **[Metabase](https://github.com)** for building First Response Time (FRT), SLA compliance, CSAT, and ticket-volume dashboards.
+- **[Papercups](https://github.com/papercups-io/papercups)** [![GitHub stars](https://img.shields.io/github/stars/papercups-io/papercups?style=social&color=white)](https://github.com/papercups-io/papercups/stargazers)  
+  Open-source live customer chat widget written in Elixir/Phoenix with Slack/Mattermost two-way sync and customizable web embeds.
 
-- Many community **Chatwoot / Zammad + Ollama / vLLM** bot webhooks for automated Tier-1 ticket drafting and multilingual translation.
+- **[FreeSWITCH](https://github.com/signalwire/freeswitch)** [![GitHub stars](https://img.shields.io/github/stars/signalwire/freeswitch?style=social&color=white)](https://github.com/signalwire/freeswitch/stargazers)  
+  Scalable open-source communications platform for cloud voice telephony, IVR menus, and call-center ACD routing.
 
+- **[FreeScout](https://github.com/freescout-help-desk/freescout)** [![GitHub stars](https://img.shields.io/github/stars/freescout-help-desk/freescout?style=social&color=white)](https://github.com/freescout-help-desk/freescout/stargazers)  
+  Lightweight, self-hosted Help Scout and Zendesk alternative built on PHP/Laravel featuring shared team inboxes, agent collision detection, and modular plugins.
 
+- **[osTicket](https://github.com/osTicket/osTicket)** [![GitHub stars](https://img.shields.io/github/stars/osTicket/osTicket?style=social&color=white)](https://github.com/osTicket/osTicket/stargazers)  
+  Battle-tested open-source support ticketing system routing email, web forms, and API inquiries into customizable queues, SLAs, and agent auto-assignments.
 
-**Frameworks for building custom systems**: Combine **Chatwoot / Zammad / Frappe Helpdesk** (omnichannel support inbox), **Outline / BookStack** (public Help Center), **Onyx + Ollama** (AI support agent), **Formbricks** (post-resolution CSAT), and **Metabase** (support SLA analytics) for a sovereign Customer Service & Support stack.
+- **[Asterisk](https://github.com/asterisk/asterisk)** [![GitHub stars](https://img.shields.io/github/stars/asterisk/asterisk?style=social&color=white)](https://github.com/asterisk/asterisk/stargazers)  
+  Open-source PBX and telephony toolkit powering custom call-center queues, IVR trees, and VoIP customer support desks.
 
+- **[Chaskiq](https://github.com/chaskiq/chaskiq)** [![GitHub stars](https://img.shields.io/github/stars/chaskiq/chaskiq?style=social&color=white)](https://github.com/chaskiq/chaskiq/stargazers)  
+  Open-source conversational marketing and live-chat support platform (Intercom alternative) with an embeddable messenger and automated campaigns.
 
+- **[Frappe Helpdesk](https://github.com/frappe/helpdesk)** [![GitHub stars](https://img.shields.io/github/stars/frappe/helpdesk?style=social&color=white)](https://github.com/frappe/helpdesk/stargazers)  
+  Modern, sleek open-source customer support ticketing app built on the Frappe Framework offering SLA policies, saved replies, knowledge base articles, and ERPNext order context.
 
-## How to Contribute
+- **[Peppermint](https://github.com/Peppermint-Lab/peppermint)** [![GitHub stars](https://img.shields.io/github/stars/Peppermint-Lab/peppermint?style=social&color=white)](https://github.com/Peppermint-Lab/peppermint/stargazers)  
+  Clean, modern open-source ticket management and helpdesk workspace built with TypeScript, Next.js, and PostgreSQL for streamlined customer and IT support.
 
+- **[Faveo Helpdesk (Community Edition)](https://github.com/ladybirdweb/faveo-helpdesk)** [![GitHub stars](https://img.shields.io/github/stars/ladybirdweb/faveo-helpdesk?style=social&color=white)](https://github.com/ladybirdweb/faveo-helpdesk/stargazers)  
+  Open-source automated helpdesk system built on Laravel featuring ticket lifecycle management, canned responses, SLA reminders, and a client portal.
 
+- **[Request Tracker (RT — Best Practical)](https://github.com/bestpractical/rt)** [![GitHub stars](https://img.shields.io/github/stars/bestpractical/rt?style=social&color=white)](https://github.com/bestpractical/rt/stargazers)  
+  Mature, industrial-strength open-source enterprise ticketing system trusted by universities, security teams, and global organizations for high-volume email/web issue tracking.
+
+- **[Znuny (LTS Fork of OTRS)](https://github.com/znuny/Znuny)** [![GitHub stars](https://img.shields.io/github/stars/znuny/Znuny?style=social&color=white)](https://github.com/znuny/Znuny/stargazers)  
+  Enterprise-grade open-source service desk and ticketing system supporting ITIL processes, granular queue ACLs, SLA escalations, and automated email/SOAP/REST workflows.
+
+- **[Tiledesk](https://github.com/Tiledesk/tiledesk-dashboard)** [![GitHub stars](https://img.shields.io/github/stars/Tiledesk/tiledesk-dashboard?style=social&color=white)](https://github.com/Tiledesk/tiledesk-dashboard/stargazers)  
+  Open-source live chat and conversational AI chatbot platform combining visual dialogue flow builders, omnichannel handoff to human agents, and WhatsApp/web widgets.
+
+> 💡 **Frameworks for building custom systems**: Combine **Chatwoot / Zammad / Frappe Helpdesk** (omnichannel support inbox), **Outline / BookStack** (public Help Center), **Onyx + Ollama** (AI support agent), **Formbricks** (post-resolution CSAT), and **Metabase** (support SLA analytics) for a sovereign Customer Service & Support stack.
+
+## 🤝 How to Contribute
 
 1. Fork the repo.
-
 2. Add/edit entries in `README.md` (follow existing format).
-
 3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+4. Submit a PR with a short explanation.
 
-4. Submit PR with a short explanation.
-
-
-
-Star the repo if you find it useful!
-
-
-
-## Disclaimer
-
-
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
-
 - Customer service and support platforms ingest sensitive customer PII, attachments, order histories, and support transcripts; deployments must enforce TLS encryption, encryption at rest, SSO/MFA, PII redaction, and regional privacy compliance (GDPR, CCPA/CPRA, India's DPDP Act).
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Customer-Service-Support&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Customer-Service-Support&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for visiting **Awesome Customer Service & Support**! 🙏
+
+If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your team and community
+- ☕ **[Buy me a coffee via GitHub Sponsors](https://github.com/sponsors/ishandutta2007)**
