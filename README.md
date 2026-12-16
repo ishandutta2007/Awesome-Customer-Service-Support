@@ -40,67 +40,24 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global customer service software market is estimated at **$15.6B–$19.1B in 2026** (with the core helpdesk segment at **$13.6B–$15.6B**), expanding rapidly at ~12%–20% CAGR driven by AI support agents and automated self-service. Structurally, the sector is **fragmented at the base**—with thousands of niche and SMB-focused vendors—while **concentrated at the top**, where a handful of enterprise platform giants (Oracle, Salesforce, ServiceNow, Zendesk) capture the majority of large-scale deployments and revenue.
+
 ## SaaS/Hosted Platforms
 
-
-
-- **[Zendesk](https://zendesk.com)**  
-
-  Leading customer service and engagement platform offering omnichannel ticketing, live messaging, customizable Help Centers, workforce management, and AI resolution bots.
-
-
-
-- **[Salesforce Service Cloud](https://salesforce.com)**  
-
-  Enterprise customer service CRM platform uniting case management, omnichannel routing, knowledge bases, telephony CTI, and autonomous Agentforce support agents.
-
-
-
-- **[ServiceNow Customer Service Management (CSM)](https://servicenow.com)**  
-
-  Enterprise service operations platform connecting customer-facing support portals directly with back-office engineering, IT, and field operations workflows.
-
-
-
-- **[Oracle Service Cloud (Oracle B2C & B2B Service)](https://oracle.com)**  
-
-  Cloud customer service suite combining cross-channel contact center tools, intelligent knowledge management, digital self-service, and ERP integration.
-
-
-
-- **[Intercom](https://intercom.com)**  
-
-  AI-first customer service platform pairing an in-app messenger and omnichannel inbox with Fin AI agents trained on verified support documentation.
-
-
-
-- **[Freshdesk (Freshworks)](https://freshworks.com)**  
-
-  Cloud helpdesk and customer support software featuring automated ticket dispatch, SLA management, parent-child ticketing, and Freddy AI self-service.
-
-
-
-- **[Help Scout](https://helpscout.com)**  
-
-  Customer-centric shared inbox, knowledge base (`Docs`), and contextual embeddable support widget (`Beacon`) designed for fast, human support teams.
-
-
-
-- **[Zoho Desk](https://zoho.com)**  
-
-  Context-aware omnichannel helpdesk software integrating email, phone, chat, social media, sentiment analysis (`Zia`), and Zoho CRM records.
-
-
-
-- **[Gorgias](https://gorgias.com)**  
-
-  Customer experience and helpdesk platform purpose-built for e-commerce brands with deep Shopify, Magento, and BigCommerce order/refund actions inside tickets.
-
-
-
-- **[Kustomer](https://kustomer.com)**  
-
-  CRM-centric customer service platform displaying complete timeline histories of orders, shipments, and omnichannel conversations in a single agent view.
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Scale (Revenue / Valuation) |
+| --- | --- | --- | --- | --- |
+| **[Oracle Service Cloud (Oracle B2C & B2B Service)](https://oracle.com)** | Cloud customer service suite combining cross-channel contact center tools, intelligent knowledge management, digital self-service, and ERP integration. | Custom enterprise pricing via Universal Credits or named-user licensing | **30-day free trial** with **$300 in cloud credits** (OCI Always Free tier covers micro-VMs/dev infra, not Service Cloud apps) | ~$67.4B FY26 revenue (~$307B market cap) |
+| **[Salesforce Service Cloud](https://salesforce.com)** | Enterprise customer service CRM platform uniting case management, omnichannel routing, knowledge bases, telephony CTI, and autonomous Agentforce support agents. | **$25/user/month** (Starter Suite, billed annually); Pro Suite $100/user/mo; Enterprise $195+/user/mo | **30-day free trial** with pre-configured tier evaluation and standard org data/API limits (no free-forever plan) | ~$41.5B FY26 revenue (~$132B–$160B market cap) |
+| **[ServiceNow Customer Service Management (CSM)](https://servicenow.com)** | Enterprise service operations platform connecting customer-facing support portals directly with back-office engineering, IT, and field operations workflows. | Quote-based, estimated **$70–$200+/fulfiller/month** (Standard, Pro, Enterprise) | **No public free trial** for core platform (sales-led demo); **30-day Store app trials** on non-prod instances & free Personal Developer Instances (PDIs) | ~$15B+ annual subscription run-rate (~$83B–$95B market cap) |
+| **[Zendesk](https://zendesk.com)** | Leading customer service and engagement platform offering omnichannel ticketing, live messaging, customizable Help Centers, workforce management, and AI resolution bots. | **$19/agent/month** (Support Team, billed annually); Suite Team $55/agent/mo; Suite Pro $115/agent/mo | **14-day free trial** unlocking Suite Professional features & AI previews, no credit card required (no free-forever plan) | ~$1.5B–$2B ARR ($10.2B take-private valuation) |
+| **[Zoho Desk](https://zoho.com)** | Context-aware omnichannel helpdesk software integrating email, phone, chat, social media, sentiment analysis (`Zia`), and Zoho CRM records. | **$7/agent/month** (Express, up to 5 agents, billed annually); Standard $14/agent/mo; Pro $23/agent/mo | **Free-forever edition** for up to **3 agents** (email ticketing & private knowledge base); **15-day free trial** on paid tiers | ~$1.5B+ global revenue (~$10B–$12B est. private valuation) |
+| **[Freshdesk (Freshworks)](https://freshworks.com)** | Cloud helpdesk and customer support software featuring automated ticket dispatch, SLA management, parent-child ticketing, and Freddy AI self-service. | **$19/agent/month** (Growth, billed annually); Pro $55/agent/mo; Enterprise $89/agent/mo | **14-day free trial** unlocking Enterprise plan features (free-forever plan discontinued) | ~$934M–$959M TTM revenue (~$3B market cap) |
+| **[Intercom](https://intercom.com)** | AI-first customer service platform pairing an in-app messenger and omnichannel inbox with Fin AI agents trained on verified support documentation. | **$29/seat/month** (Essential, billed annually; $39 monthly) + **$0.99/Fin AI resolution** | **14-day free trial** with no credit card required (no free-forever plan) | ~$400M est. ARR (late-stage private unicorn) |
+| **[Gorgias](https://gorgias.com)** | Customer experience and helpdesk platform purpose-built for e-commerce brands with deep Shopify, Magento, and BigCommerce order/refund actions inside tickets. | **$10/month** (Starter: 50 tickets/mo, max 3 seats); Basic $50–$60/mo (300 tickets/mo) | **7-day free trial** capped at **10 email ticket messages** (no free-forever plan) | ~$60M–$75M est. ARR ($530M–$710M valuation) |
+| **[Help Scout](https://helpscout.com)** | Customer-centric shared inbox, knowledge base (`Docs`), and contextual embeddable support widget (`Beacon`) designed for fast, human support teams. | **$25/user/month** (Standard, billed annually; $30 monthly); Plus $45/user/mo | **Free-forever plan** up to **5 users**, **1 shared inbox**, **1 Docs site** (10 articles), & **100 contacts/mo**; **15-day free trial** on Standard/Plus | Tens of millions est. ARR (private SMB-focused) |
+| **[Kustomer](https://kustomer.com)** | CRM-centric customer service platform displaying complete timeline histories of orders, shipments, and omnichannel conversations in a single agent view. | **$89–$139+/user/month** (quote-based, annual commitment with **8-seat minimum**) | **No self-serve free trial** or free-forever plan; custom pilots available via sales | Private enterprise CRM helpdesk (acquired by Meta in 2020 for ~$400M, later spun out) |
 
 
 
