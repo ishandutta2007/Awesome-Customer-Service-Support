@@ -58,6 +58,8 @@ The global customer service software market is estimated at **$15.6B–$19.1B in
 - **[n8n](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Workflow automation platform for automating ticket triage, VIP customer Slack alerts, sentiment tagging via local LLMs, and CRM/billing status lookups.
 
+- **[FeedLog](https://github.com/linkcraftstudio/feedlog)** [![GitHub_Stars](https://img.shields.io/github/stars/linkcraftstudio/feedlog?style=social&color=white)](https://github.com/linkcraftstudio/feedlog/stargazers) Open-source AI customer support platform for SaaS teams, combining an in-app AI agent grounded in product knowledge, a shared inbox for human handoffs, and feedback boards connected to roadmaps and changelogs.
+
 - **[Apache Superset](https://github.com/apache/superset)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
   Enterprise-ready data visualization and BI platform for building First Response Time (FRT), SLA compliance, CSAT, and ticket-volume dashboards.
 
